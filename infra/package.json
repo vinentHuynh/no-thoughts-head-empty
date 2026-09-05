@@ -1,0 +1,26 @@
+{
+  "name": "@second-brain/infra",
+  "version": "0.0.0",
+  "description": "CDK infrastructure: private S3 bucket, ingest Lambda, REST API Gateway, IAM, budget alarm.",
+  "type": "module",
+  "bin": { "second-brain-infra": "bin/app.ts" },
+  "scripts": {
+    "synth": "cdk synth",
+    "deploy": "cdk deploy",
+    "diff": "cdk diff",
+    "destroy": "cdk destroy",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "echo \"(no infra unit tests yet)\" && exit 0"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "^2.170.0",
+    "constructs": "^10.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "aws-cdk": "^2.170.0",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "types": [],
+    // DOM is included for type declarations only (TextEncoder, crypto.subtle) —
+    // Web-standard globals present in every target runtime (Node 20+, browsers,
+    // Expo). No DOM runtime dependency is introduced.
+    "lib": ["ES2022", "DOM"]
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["src/**/*.test.ts", "dist", "node_modules"]
+}

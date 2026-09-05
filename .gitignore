@@ -1,0 +1,24 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.turbo/
+
+# infra / cdk
+infra/cdk.out/
+infra/.cdk.staging/
+
+# local vaults & env
+.vault/
+*.local
+.env
+.env.*
+!.env.example
+
+# go cli build output
+packages/cli/brain
+packages/cli/dist/
+
+# os / editor
+.DS_Store
+*.log
+coverage/

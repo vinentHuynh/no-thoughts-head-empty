@@ -1,0 +1,21 @@
+{
+  "name": "second-brain",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Personal local-first second brain: capture, classify, sync, search, brain-map graph.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  },
+  "packageManager": "pnpm@11.9.0"
+}
